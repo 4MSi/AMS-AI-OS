@@ -1,0 +1,17 @@
+{
+  "name": "AMS AI OS",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "forwardPorts": [8082],
+  "portsAttributes": {
+    "8082": {
+      "label": "AMS AI OS",
+      "visibility": "private",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/bootstrap.sh"
+}
